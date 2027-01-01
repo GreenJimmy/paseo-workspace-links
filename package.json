@@ -6,13 +6,13 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@getpaseo/client": "^0.4.0",
-    "@getpaseo/protocol": "^0.6.1",
-    "@tanstack/react-query": "^5.90.11",
+    "@getpaseo/client": "^0.23.2",
+    "@getpaseo/protocol": "^0.23.2",
+    "@tanstack/react-query": "^5.109.0",
     "@types/react": "~19.3.0",
     "react": "19.3.1",
-    "react-native": "0.81.5",
+    "react-native": "0.89.1",
     "typescript": "^5.9.3",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   }
 }
